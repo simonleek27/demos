@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser experiments · simonleek27</title>
+<meta name="description" content="Try a camera keyboard, replay a climb or sing in harmony. Three interactive projects by simonleek27.">
+<meta property="og:image" content="https://simonleek27.github.io/demos/crux.jpg">
+<link rel="icon" href="mark.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(90%,1250px);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#18201d;background:#f8f9f6;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+header,footer,.row,.brand,button,header a{display:flex;align-items:center}
+header,footer,.row{justify-content:space-between}
+header{height:88px;border-bottom:1px solid #d5dad4}
+.brand{font-size:19px;font-weight:650;gap:11px;letter-spacing:-.04em}
+header a,button{gap:7px;font:inherit;font-weight:550;font-size:14px}
+h1{font-size:clamp(42px,5.6vw,82px);letter-spacing:-.065em;line-height:1.04;margin:clamp(44px,6.6vw,100px) 0 18px;font-weight:620}
+p{margin:0;color:#505a55}
+.intro{font-size:clamp(17px,1.5vw,21px);line-height:1.38}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px);margin:clamp(36px,4.6vw,68px) 0 56px}
+article{display:flex;flex-direction:column}
+.demo{display:block;flex:1}
+.preview{display:flex;background:var(--tint);padding:7% 6%;border-radius:16px;overflow:hidden}
+.preview img{width:100%;aspect-ratio:1.6;border-radius:6px;box-shadow:0 6px 16px #19264b21,0 1px 3px #19264b1a;transition:transform .23s}
+a:hover img{transform:translateY(-3px) scale(1.025)}
+h2{display:flex;align-items:center;justify-content:space-between;font-size:30px;font-weight:610;letter-spacing:-.05em;line-height:1.25;margin:22px 0 7px}
+h2 svg{width:24px;height:24px}
+.demo:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.row{margin-top:20px}
+button{color:#2c3831;border:1px solid #cdd4ce;padding:9px 14px;background:transparent;cursor:pointer;border-radius:100px;min-height:42px}
+button:hover{background:#e8ede6}
+svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+footer{padding:24px 0 32px;border-top:1px solid #d5dad4;gap:14px;color:#56605a;font-size:14px}
+footer button{white-space:nowrap}
+a:focus-visible,button:focus-visible{outline:3px solid #3059de;outline-offset:4px}
+@media(max-width:850px){section{grid-template-columns:1fr;gap:44px}body{max-width:530px}header{height:72px}h2{margin-top:16px}.row{margin-top:14px}footer{align-items:flex-start;flex-direction:column}h1{font-size:clamp(40px,10.5vw,58px)}}
+@media(prefers-reduced-motion:reduce){.preview img{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img width="34" height="34" alt="" src="mark.svg">simonleek27</div>
+<a href="https://github.com/simonleek27/demos">View source <svg aria-hidden="true"><path d="M3 14 14 3M5 3h9v9"/></svg></a></header>
+<main>
+<h1>Browser experiments</h1>
+<p class="intro">Try all three right here. No downloads or sign-ups.</p>
+<section aria-label="Projects">
+<article>
+<a class="demo" href="./tapdesk/">
+<div class="preview" style="--tint:#dfebc9"><img src="tapdesk.jpg" alt=""></div>
+<h2>Tapdesk<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+<p>Type by tapping your desk in view of a camera, or try the on-screen keyboard.</p>
+</a>
+<div class="row"><button aria-label="Copy Tapdesk link" data-url="./tapdesk/"><svg aria-hidden="true"><rect x="6" y="6" width="9" height="9" rx="2"/><path d="M3 11H2.8A1.8 1.8 0 0 1 1 9.2V3a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2"/></svg><span aria-live="polite">Copy link</span></button></div>
+</article>
+<article>
+<a class="demo" href="./crux/">
+<div class="preview" style="--tint:#dce5f8"><img src="crux.jpg" alt=""></div>
+<h2>Crux<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+<p>Step through a climb frame by frame. Explore the sample video or import your own.</p>
+</a>
+<div class="row"><button aria-label="Copy Crux link" data-url="./crux/"><svg aria-hidden="true"><rect x="6" y="6" width="9" height="9" rx="2"/><path d="M3 11H2.8A1.8 1.8 0 0 1 1 9.2V3a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2"/></svg><span aria-live="polite">Copy link</span></button></div>
+</article>
+<article>
+<a class="demo" href="./overtone/">
+<div class="preview" style="--tint:#e5e0fa"><img src="overtone.jpg" alt=""></div>
+<h2>Overtone<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+<p>Sing into your mic to hear live harmonies, or play the demo with headphones.</p>
+</a>
+<div class="row"><button aria-label="Copy Overtone link" data-url="./overtone/"><svg aria-hidden="true"><rect x="6" y="6" width="9" height="9" rx="2"/><path d="M3 11H2.8A1.8 1.8 0 0 1 1 9.2V3a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2"/></svg><span aria-live="polite">Copy link</span></button></div>
+</article>
+</section>
+</main>
+<footer>Camera, microphone and file processing happen on your device.
+<button data-url="./"><span aria-live="polite">Copy collection link</span></button></footer>
+<script>
+for(const button of document.querySelectorAll('button[data-url]')){
+ const label=button.querySelector('span'), original=label.textContent
+ let timer
+ button.onclick=async()=>{
+  const url=new URL(button.dataset.url,location.href).href
+  try{
+   await navigator.clipboard.writeText(url)
+   label.textContent='Link copied'
+   clearTimeout(timer)
+   timer=setTimeout(()=>label.textContent=original,1800)
+  }catch{window.prompt('Copy this link',url)}
+ }
+}
+</script>
+</body>
+</html>

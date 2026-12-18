@@ -1,0 +1,22 @@
+{
+  "name": "overtone-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node prepare.cjs && vite --host 127.0.0.1",
+    "test": "node test.cjs && node songtest.mjs",
+    "build": "node prepare.cjs && vite build && node pack.cjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "lucide-react": "1.93.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "vite": "8.4.4",
+    "prettier": "3.6.2"
+  }
+}

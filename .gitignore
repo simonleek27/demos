@@ -1,0 +1,9 @@
+node_modules
+dist/
+.DS_Store
+.env*
+*.log
+apps/*/src/inline.js
+apps/*/Crux.html
+apps/*/Overtone.html
+apps/*/Tapdesk.html
